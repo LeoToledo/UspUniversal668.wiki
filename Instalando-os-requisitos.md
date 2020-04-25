@@ -1,6 +1,7 @@
 # Pré-requisitos
 ## Sistema operacional e versão Python
-Sugerimos a utilização do **Ubuntu 16.04 LTS** com versão de **Python 3.6**. Além disso, vamos utilizar ambientes virtuais em Python, sugerimos a utilização de um gerenciador [Conda](https://docs.anaconda.com/anaconda/navigator/tutorials/) desses ambientes.
+Sugerimos a utilização do **Ubuntu 16.04 LTS** com versão de **Python 3.6**. 
+Além disso, vamos utilizar ambientes virtuais em Python, sugerimos a utilização de um gerenciador [Conda](https://docs.anaconda.com/anaconda/navigator/tutorials/) desses ambientes.
 
 ## Instalando o Gym
 Vamos utilizar o ambiente Gym para simulação em Aprendizado por reforço.
