@@ -37,3 +37,15 @@ git clone https://github.com/openai/mujoco-py.git \
 cd mujoco-py \
 python3 setup.py install
 ```
+
+## 3) Verificando a instalação
+Agora no seu terminal, digite ```python3``` e digite, linha por linha, os comandos abaixo, para verificar se tudo está funcionando.
+
+```python
+import mujoco_py
+import gym
+env = gym.make('Hopper-v2')
+env.render()
+```
+
+Caso apareça a imagem abaixo, significa que você está pronto para rodar a biblioteca de Transferência de Aprendizado! Siga o próximo tutorial.
