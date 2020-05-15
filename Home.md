@@ -11,19 +11,21 @@ Para utilizar a biblioteca, basta ir na pasta [raiz](https://github.com/EESC-MKG
 
 Para o usuário que está acostumado com o terminal, basta executar o comando abaixo para fazer uma cópia do diretório no seu pc. Para isso, é necessário ter uma [versão Git](sudo apt-get install git-all) instalada no seu pc.
 
-```python
+```
 git clone https://github.com/EESC-MKGroup/UspUniversal668
 ```
 
 Depois, mude seu terminal para a nova pasta com o comando
 
-```python
+```
 cd UspUniversal668
 ```
 
 ## Passo 1: simulação numérica
 O primeiro passo consiste no treinamento da rede que vai ser treinada com um modelo numérico.
 
-A interface vem com um modelo pronto de um pêndulo invertido com base móvel.
+A interface vem com um modelo pronto de um pêndulo invertido com base móvel, próprio do ambiente do ```gym```. Esse modelo possue apenas duas ações de controle: aplicar uma força para a direita na base ou uma força para a esquerda. 
+
+O objetivo é deixar o pêndulo equilibrado em cima do carrinho. Caso o pêndulo saia da tela ou o ângulo $\theta$ seja maior que $\pm 15 \degree$, aquele episódio é abandonado e o treinamento recomeça.
 
 ![Pêndulo invertido de base móvel](https://github.com/LeoToledo/UspUniversal668/blob/master/images/ip_num.png)
