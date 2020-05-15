@@ -25,3 +25,5 @@ cd UspUniversal668
 O primeiro passo consiste no treinamento da rede que vai ser treinada com um modelo numérico.
 
 A interface vem com um modelo pronto de um pêndulo invertido com base móvel.
+
+![Pêndulo invertido de base móvel](https://github.com/LeoToledo/UspUniversal668/blob/master/images/ip_num.png)
