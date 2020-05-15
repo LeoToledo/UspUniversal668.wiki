@@ -26,6 +26,8 @@ O primeiro passo consiste no treinamento da rede que vai ser treinada com um mod
 
 A interface vem com um modelo pronto de um pêndulo invertido com base móvel, próprio do ambiente do ```gym```. Esse modelo possue apenas duas ações de controle: aplicar uma força para a direita na base ou uma força para a esquerda. 
 
-O objetivo é deixar o pêndulo equilibrado em cima do carrinho. Caso o pêndulo saia da tela ou o ângulo $\theta$ seja maior que $\pm 15 \degree$, aquele episódio é abandonado e o treinamento recomeça.
+O objetivo é deixar o pêndulo equilibrado em cima do carrinho. Caso o pêndulo saia da tela ou o ângulo [f1] seja maior que $\pm 15 \degree$, aquele episódio é abandonado e o treinamento recomeça.
 
 ![Pêndulo invertido de base móvel](https://github.com/LeoToledo/UspUniversal668/blob/master/images/ip_num.png)
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\theta
