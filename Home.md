@@ -21,7 +21,7 @@ Depois, mude seu terminal para a nova pasta com o comando
 cd UspUniversal668
 ```
 
-## Passo 1: simulação numérica
+## Nosso modelos: simulação numérica e de corpo rígido
 O primeiro passo consiste no treinamento da rede que vai ser treinada com um modelo numérico.
 
 A interface vem com um modelo pronto de um pêndulo invertido com base móvel, próprio do ambiente do ```gym```. Esse modelo possue apenas duas ações de controle: aplicar uma força para a direita na base ou uma força para a esquerda. 
@@ -29,3 +29,27 @@ A interface vem com um modelo pronto de um pêndulo invertido com base móvel, p
 O objetivo é deixar o pêndulo equilibrado em cima do carrinho. Caso o pêndulo saia da tela ou seu ângulo com a vertical seja maior que 15 graus, aquele episódio é abandonado e o treinamento recomeça.
 
 ![Pêndulo invertido de base móvel](https://github.com/LeoToledo/UspUniversal668/blob/master/images/ip_num.png)
+
+```TODO```
+
+![ip_mj](https://github.com/LeoToledo/UspUniversal668/blob/master/images/ip_mj.png)
+
+## Passo 1: abrindo a interface
+
+![interface](https://github.com/LeoToledo/UspUniversal668/blob/master/images/interface.png)
+
+## Passo 2: configurando os parâmetros
+
+```TODO```
+
+## Passo 3: treinando o modelo numérico
+
+```TODO```
+
+## Passo 4: treinando o modelo de corpo rígido
+
+```TODO```
+
+## Passo 5: transferência de aprendizado
+
+```TODO```
