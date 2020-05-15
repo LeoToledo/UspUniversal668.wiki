@@ -49,3 +49,13 @@ env.render()
 ```
 
 Caso apareça a imagem abaixo, significa que você está pronto para rodar a biblioteca de Transferência de Aprendizado! Siga o próximo tutorial.
+
+## 4) Instalando os requisitos para interface
+A interface exige o pacote PyQt5 e deve ser instalado com os seguintes comandos no seu terminal:
+
+```python
+pip install PyQt5
+```
+
+## 5) Pronto!
+Agora você pode usar a biblioteca. Siga os próximos passos para utilizar a biblioteca.
