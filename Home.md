@@ -47,8 +47,13 @@ O objetivo é deixar o pêndulo equilibrado em cima do carrinho. Caso o pêndulo
 ```TODO```
 
 ## Passo 4: treinando o modelo de corpo rígido
-
 ```TODO```
+Para o treinamento, utilizando o método DDQN - Double Deep Q-Learning. Uma
+rede de Perceptrons Multi-Camadas com 4 camadas ocultas contendo 64, 32, 24 e 10
+neurônios, respectivamente, foi suficiente para a resolução do problema. O fator de
+desconto utilizado foi 0,99, a taxa de aprendizado 0,01 e a taxa de exploração inicialmente
+recebe o valor 1 e sofre um decaimento de 0,01 a cada episódio, com uma limitação inferior
+de 0,1. O número de episódios utilizados foi 500, com 1200 iterações por episódio.
 
 ## Passo 5: transferência de aprendizado
 
