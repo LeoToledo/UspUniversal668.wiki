@@ -58,9 +58,14 @@ de 0,1. O número de episódios utilizados foi 500, com 1200 iterações por epi
 
 Dado que a proposta envolve o treinamento utilizando o ambiente de simulação computacional Mujoco, há um espaço de ações infinito. O DDQN, por sua vez, é um método com tal espaço finito. Desse modo, foi necessário realizar uma discretização do espaço de ações da simulação. Desse modo, 2 ações foram fixadas: uma que levava a base móvel para a esquerda e outra para a direita. A Figura abaixo apresenta o gráfico de recompensa por episódio do treinamento com o modelo numérico com Mujoco.
 
+![Recompensa por episódio - Modelo Numérico e Mujoco](https://github.com/LeoToledo/UspUniversal668/blob/master/images/MujocoxNumerico.png)
+
 ## Passo 5: transferência de aprendizado
 
 ```TODO```
 
 Após o treinamento de ambos os modelos separadamente, foi realizado um teste para checagem do impacto da transferência de aprendizado. Primeiramente, foi realizado o treinamento no modelo numérico. Posteriormente, foram salvos os pesos da rede neural treinada. Então, no modelo com Mujoco, foram treinados dois casos: No primeiro, foram carregados inicialmente os pesos da rede treinada, ou seja, foi realizada a transferência de aprendizado. No segundo, nenhuma transferência foi realizada.
+
 A Figura abaixo ilustra a comparação entre os dois cenários, comprovando a convergência mais rápida de modelos que utilizam treinamento prévio. O caso azul, com transferência de aprendizado, atinge os valores máximos de recompensa por volta de 800 iterações, enquanto o caso sem aprendizado (treinado direto no Mujoco), em mais de 1400 iterações, não atingiu ainda a máxima recompensa. Isso indica a potencialidade da técnica de transferência.
+
+![Figura 15: Análise do impacto da transferência de aprendizado](https://github.com/LeoToledo/UspUniversal668/blob/master/images/MujocoxNumerico.png)
