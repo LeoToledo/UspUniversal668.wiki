@@ -68,4 +68,4 @@ Após o treinamento de ambos os modelos separadamente, foi realizado um teste pa
 
 A Figura abaixo ilustra a comparação entre os dois cenários, comprovando a convergência mais rápida de modelos que utilizam treinamento prévio. O caso azul, com transferência de aprendizado, atinge os valores máximos de recompensa por volta de 800 iterações, enquanto o caso sem aprendizado (treinado direto no Mujoco), em mais de 1400 iterações, não atingiu ainda a máxima recompensa. Isso indica a potencialidade da técnica de transferência.
 
-![Figura 15: Análise do impacto da transferência de aprendizado](https://github.com/LeoToledo/UspUniversal668/blob/master/images/MujocoxNumerico.png)
+![Figura 15: Análise do impacto da transferência de aprendizado](https://github.com/LeoToledo/UspUniversal668/blob/master/images/ComTransferxSemTransfer.png)
