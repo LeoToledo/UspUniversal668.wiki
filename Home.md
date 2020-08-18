@@ -54,6 +54,7 @@ neurônios, respectivamente, foi suficiente para a resolução do problema. O fa
 desconto utilizado foi 0,99, a taxa de aprendizado 0,01 e a taxa de exploração inicialmente
 recebe o valor 1 e sofre um decaimento de 0,01 a cada episódio, com uma limitação inferior
 de 0,1. O número de episódios utilizados foi 500, com 1200 iterações por episódio.
+Dado que a proposta envolve o treinamento utilizando o ambiente de simulação computacional Mujoco, há um espaço de ações infinito. O DDQN, por sua vez, é um método com tal espaço finito. Desse modo, foi necessário realizar uma discretização do espaço de ações da simulação. Desse modo, 2 ações foram fixadas: uma que levava a base móvel para a esquerda e outra para a direita. A Figura abaixo apresenta o gráfico de recompensa por episódio do treinamento com o modelo numérico com Mujoco.
 
 ## Passo 5: transferência de aprendizado
 
