@@ -40,7 +40,13 @@ O objetivo é deixar o pêndulo equilibrado em cima do carrinho. Caso o pêndulo
 
 ## Passo 2: configurando os parâmetros
 
-```TODO```
+O desenvolvimento da interface gráfica em python teve como objetivo oferecer maior
+acessibilidade ao software de treinamento, permitindo que um número maior de usuários
+possa manipulá-lo. A primeira etapa da interface é a seleção do modelo, parâmetros
+referentes à simulação e definição do número de camadas e neurônios.
+
+![](https://github.com/LeoToledo/UspUniversal668/blob/master/images/parametros.png)
+
 
 ## Passo 3: treinando o modelo numérico
 
@@ -51,10 +57,17 @@ relação à vertical. Assume-se massa ao pêndulo, massa à base, é o comprime
 pêndulo e ele é simétrico (seu centro de massa é na metade do seu comprimento). Além
 disso, a ação de controle disponível é a força que movimenta a base para a esquerda ou
 para a direita. Despreza-se atritos na junta rotativa P e assume-se gravidade.
+
 ![](https://github.com/LeoToledo/UspUniversal668/blob/master/images/modelo-numerico.png)
+
+Essas equações são utilizadas para implementar em um simulador numérico e
+realizar a tarefa correspondente de projeto do controlador. Esse controlador treinará a
+primeira rede neural com aprendizado por reforço profundo, sendo em seguida refinada com
+transferência simulado-para-simulado, melhorando o desempenho da rede em um menor
+tempo de treinamento.
+
 ## Passo 4: treinando o modelo de corpo rígido
 
-```TODO```
 Para o treinamento, utilizando o método DDQN - Double Deep Q-Learning. Uma
 rede de Perceptrons Multi-Camadas com 4 camadas ocultas contendo 64, 32, 24 e 10
 neurônios, respectivamente, foi suficiente para a resolução do problema. O fator de
