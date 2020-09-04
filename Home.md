@@ -30,7 +30,6 @@ O objetivo é deixar o pêndulo equilibrado em cima do carrinho. Caso o pêndulo
 
 ![Pêndulo invertido de base móvel](https://github.com/LeoToledo/UspUniversal668/blob/master/images/ip_num.png)
 
-```TODO```
 
 ![ip_mj](https://github.com/LeoToledo/UspUniversal668/blob/master/images/ip_mj.png)
 
@@ -80,8 +79,6 @@ Dado que a proposta envolve o treinamento utilizando o ambiente de simulação c
 ![Recompensa por episódio - Modelo Numérico e Mujoco](https://github.com/LeoToledo/UspUniversal668/blob/master/images/MujocoxNumerico.png)
 
 ## Passo 5: transferência de aprendizado
-
-```TODO```
 
 Após o treinamento de ambos os modelos separadamente, foi realizado um teste para checagem do impacto da transferência de aprendizado. Primeiramente, foi realizado o treinamento no modelo numérico. Posteriormente, foram salvos os pesos da rede neural treinada. Então, no modelo com Mujoco, foram treinados dois casos: No primeiro, foram carregados inicialmente os pesos da rede treinada, ou seja, foi realizada a transferência de aprendizado. No segundo, nenhuma transferência foi realizada.
 
