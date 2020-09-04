@@ -44,8 +44,14 @@ O objetivo é deixar o pêndulo equilibrado em cima do carrinho. Caso o pêndulo
 
 ## Passo 3: treinando o modelo numérico
 
-```TODO```
-
+A Figura abaixo apresenta um modelo físico que é utilizado para obter-se as equações
+dinâmica do sistema. Este possui 2 graus de liberdade, sendo sua posição linear em
+relação ao sistema de referência , além do ângulo que mede a posição do pêndulo em
+relação à vertical. Assume-se massa ao pêndulo, massa à base, é o comprimento do
+pêndulo e ele é simétrico (seu centro de massa é na metade do seu comprimento). Além
+disso, a ação de controle disponível é a força que movimenta a base para a esquerda ou
+para a direita. Despreza-se atritos na junta rotativa P e assume-se gravidade.
+![](https://github.com/LeoToledo/UspUniversal668/blob/master/images/modelo-numerico.png)
 ## Passo 4: treinando o modelo de corpo rígido
 
 ```TODO```
